@@ -1,2 +1,3 @@
-# papertrail
-a application that tracks overtime and papers online in realtime
+# Papertrail
+
+An application that tracks overtime and approvals online in real time.
